@@ -2,6 +2,12 @@ import Footer from '@/components/main/Footer'
 import Navbar from '@/components/main/navbar/Navbar'
 import React from 'react'
 
+export const metadata = {
+  alternates: {
+    canonical: "/privacy-policy",
+  },
+};
+
 function PrivacyPolicy() {
     return (
         <div className="flex flex-col min-h-screen">
