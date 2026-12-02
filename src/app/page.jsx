@@ -6,6 +6,7 @@ import Testimonials from "@/components/main/home/Testimonials";
 import WhyUs from "@/components/main/home/WhyUs";
 import Navbar from "@/components/main/navbar/Navbar";
 import FaqSchema from "@/components/FaqSchema";
+import FaqSection from "@/components/FaqSection";
 
 export default function page() {
   return (
@@ -20,6 +21,7 @@ export default function page() {
       <WhyUs />
       <Facts />
       <Testimonials />
+      <FaqSection />
       <div className="w-full py-4 flex justify-center items-center bg-[#f5faff81]">
         <Contact />
       </div>
