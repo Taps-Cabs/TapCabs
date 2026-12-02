@@ -3,6 +3,12 @@ import BlogsList from './components/BlogsList'
 import Navbar from '@/components/main/navbar/Navbar'
 import Footer from '@/components/main/Footer'
 
+export const metadata = {
+  alternates: {
+    canonical: "/blogs",
+  },
+};
+
 export default function page() {
     return (
         <div className='bg-gray-100'>
