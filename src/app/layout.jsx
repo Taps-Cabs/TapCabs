@@ -6,8 +6,16 @@ import { Toaster } from "react-hot-toast";
 import Script from 'next/script';
 
 export const metadata = {
-  title: "Taps Cabs",
-  description: "Go anywhere, effortlessly.",
+  metadataBase: new URL("https://www.tapscabs.com"),
+
+  title: "Hire Taxi Service & Cab Booking in Delhi | Taps Cabs",
+
+  description:
+    "Taps Cabs offers 24/7 taxi booking at affordable fares. Book online cabs, car rentals with drivers and outstation taxis in Delhi, Mumbai, Pune, Bangalore & Moradabad.",
+
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({ children }) {
